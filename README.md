@@ -16,7 +16,7 @@
 | **Release date** | November 22, 2026 
 | **Genre(s)** | Creation |
 | **Languages** | English, Vietnamese |
-| **Download** | ... |
+| **Download** | <a href="https://mcpedl.com/th-thd-bedrock-edition/" target="_blank"><img src="https://github.com/user-attachments/assets/11b255e8-4642-44a9-acea-f85734e4a06c" width="24" title="MCPEDL" /></a> |
 
 ---
 
