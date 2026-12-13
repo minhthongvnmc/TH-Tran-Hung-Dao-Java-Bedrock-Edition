@@ -44,7 +44,9 @@ Exploration & Roleplay: Ideal for players looking to explore a Vietnamese primar
 
 
 # Videos
-https://youtu.be/Y2IiG5942cw?si=d8NS8BfPJ4Uc5iKa
+soon...
+
+
 
 > **PLEASE READ CAREFULLY BEFORE DOWNLOADING / USING:**  
 > - **Copyright & Attribution:** This project is licensed under **Creative Commons Attribution-NonCommercial 3.0 (CC BY-NC 3.0)**. You are strictly prohibited from redistributing, reuploading, or publishing unauthorized copies/modifications of this map on any platform without explicit permission from MinhthongVNMC Studio.  
